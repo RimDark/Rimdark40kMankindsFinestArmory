@@ -47,7 +47,7 @@
         <label>Kraken Bolt</label>
         <description>Uncommon, heavy-penetrator round designed for precision anti-armor work. It combines a hardened diamantine tip with a reactive core that devastates targets' internal systems, allowing single-shot neutralization of highly armored or elite foes.\n\nIts high energy output requires slower, more careful aiming while making single, deadly shots.</description>
         <thingClass>Projectile_Explosive</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/Kraken_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/Kraken/Kraken_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRound</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -78,7 +78,7 @@
         <label>Tempest Bolt</label>
         <description>Specialized round housing a miniature plasma-shock generator that emits a focused EMP burst, disrupting targets' energy shields and electronic systems. Particularly effective against machines and mechanical foes.</description>
         <thingClass>Projectile_Explosive</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/Tempest_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/Tempest/Tempest_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRound</texPath>
             <graphicClass>Graphic_Single</graphicClass>
